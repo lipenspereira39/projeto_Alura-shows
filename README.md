@@ -32,9 +32,10 @@ Bem-vindo ao projeto **Alura Shows**, uma aplicação desenvolvida para gerencia
 ## Configuração do Ambiente
 
 1. Clone o repositório:
-   ```bash
-   git clone https://github.com/lipenspereira39/projeto_Alura-shows.git
-xemplo de Páginas
+
+      git clone https://github.com/lipenspereira39/projeto_Alura-shows.git
+
+### Exemplo de Páginas
 Página Inicial
 <img src="src/imagens/index.png" alt="Pgina Inicial"></img>  
 Página de Administração
@@ -42,26 +43,8 @@ Página de Administração
 Página de Login
 <img src="src/imagens/login.png" alt="Login"></img>  
 Página de Registro
-<img src="src/imagens/registrar.png" alt="Registro"></img>  
-Contribuição
+<img src="src/imagens/registrar.png" alt="Registro"></img>
+Página de depoimento
+
+#### Contribuição
 Contribuições são bem-vindas! Sinta-se à vontade para abrir issues ou enviar pull requests.
-
-Index
-
-![index](https://media.giphy.com/media/xT9IgwKKAKMcrhV5Be/giphy.gif)
-
-Admin
-
-![admin](https://media.giphy.com/media/xT9IgKhcbcvAcx4Eec/giphy.gif)
-
-Login
-
-![login](https://media.giphy.com/media/xT9IgO0n4cb311s06Y/giphy.gif)
-
-Blog
-
-![blog](https://media.giphy.com/media/3o7aD52RkT29CAdd1S/giphy.gif)
-
-Registrar
-
-![registrar](https://media.giphy.com/media/3ov9jNDmww9BGZR25q/giphy.gif)
