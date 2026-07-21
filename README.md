@@ -37,14 +37,15 @@ Bem-vindo ao projeto **Alura Shows**, uma aplicação desenvolvida para gerencia
 
 ### Exemplo de Páginas
 Página Inicial
-<img src="src/imagens/index.png" alt="Pgina Inicial"></img>  
+![Página inicial](https://github.com/lipenspereira39/projeto_Alura-shows/blob/main/WebContent/image/Captura%20de%20tela%202026-07-21%20111753.png)"   
 Página de Administração
-<img src="src/imagens/admin.png" alt="Administrao"></img>  
+![Página Administração](https://github.com/lipenspereira39/projeto_Alura-shows/blob/main/WebContent/image/Captura%20de%20tela%202026-07-21%20112217.png)"     
 Página de Login
-<img src="src/imagens/login.png" alt="Login"></img>  
+![Página Login](https://github.com/lipenspereira39/projeto_Alura-shows/blob/main/WebContent/image/Captura%20de%20tela%202026-07-21%20111851.png)"     
 Página de Registro
-<img src="src/imagens/registrar.png" alt="Registro"></img>
-Página de depoimento
+![Página Registro](https://github.com/lipenspereira39/projeto_Alura-shows/blob/main/WebContent/image/Captura%20de%20tela%202026-07-21%20111906.png)"   
+Página de depoimentos
+![Página Depoimentos](https://github.com/lipenspereira39/projeto_Alura-shows/blob/main/WebContent/image/Captura%20de%20tela%202026-07-21%20112152.png)"   
 
 #### Contribuição
 Contribuições são bem-vindas! Sinta-se à vontade para abrir issues ou enviar pull requests.
